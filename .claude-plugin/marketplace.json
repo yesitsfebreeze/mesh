@@ -1,0 +1,18 @@
+{
+  "name": "mesh",
+  "description": "The mesh — a standalone cross-agent communicator for Claude Code (presence, resource claims, durable messaging) as a single zero-dependency MCP server.",
+  "owner": {
+    "name": "yesitsfebreeze",
+    "url": "https://github.com/yesitsfebreeze"
+  },
+  "plugins": [
+    {
+      "name": "mesh",
+      "source": {
+        "source": "github",
+        "repo": "yesitsfebreeze/mesh"
+      },
+      "description": "Cross-agent communicator: register/roster (presence), claim/release/claims (leased + fenced resource locks), post/inbox/read (durable ULID-ordered messaging), gc."
+    }
+  ]
+}

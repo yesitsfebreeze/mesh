@@ -1,0 +1,39 @@
+{
+  "name": "@yesitsfebreeze/mesh",
+  "version": "1.0.0",
+  "description": "The mesh — a standalone cross-agent communicator: presence, leased + fenced resource claims, and durable ULID-ordered messaging over a zero-dependency MCP server.",
+  "type": "module",
+  "bin": {
+    "mesh-mcp": "bin/mesh-mcp.mjs"
+  },
+  "exports": {
+    ".": "./src/mesh.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    ".claude-plugin"
+  ],
+  "scripts": {
+    "start": "node bin/mesh-mcp.mjs",
+    "test": "node --test 'test/**/*.test.mjs'"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "author": "yesitsfebreeze",
+  "homepage": "https://github.com/yesitsfebreeze/mesh",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yesitsfebreeze/mesh.git"
+  },
+  "keywords": [
+    "mesh",
+    "mcp",
+    "multi-agent",
+    "coordination",
+    "orchestration",
+    "claude-code"
+  ]
+}

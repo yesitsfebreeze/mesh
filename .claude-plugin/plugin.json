@@ -1,0 +1,27 @@
+{
+  "name": "mesh",
+  "description": "The mesh — a standalone cross-agent communicator. Eight coordination verbs (presence, resource claims with leases + fencing, and durable ULID-ordered messaging) over a single MCP server. Zero dependencies, file-backed state in .mesh/.",
+  "version": "1.0.0",
+  "author": {
+    "name": "yesitsfebreeze",
+    "url": "https://github.com/yesitsfebreeze"
+  },
+  "homepage": "https://github.com/yesitsfebreeze/mesh",
+  "repository": "https://github.com/yesitsfebreeze/mesh.git",
+  "license": "MIT",
+  "keywords": [
+    "mesh",
+    "coordination",
+    "multi-agent",
+    "orchestration",
+    "mcp",
+    "locks",
+    "messaging"
+  ],
+  "mcpServers": {
+    "mesh": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/bin/mesh-mcp.mjs"]
+    }
+  }
+}
